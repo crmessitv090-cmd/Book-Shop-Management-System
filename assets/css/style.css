@@ -1,0 +1,317 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f8;
+}
+
+.container{
+    width:95%;
+    margin:20px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:6px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* FORM */
+.book-form{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.book-form input{
+    padding:8px;
+}
+
+.book-form button{
+    grid-column:span 4;
+    padding:10px;
+    background:#007bff;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+}
+
+/* TOGGLE BUTTON */
+#toggleBtn{
+    margin:15px 0;
+    padding:10px 20px;
+    background:#00c0ef;
+    color:#fff;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+/* RECORDS */
+.records-box{
+    border:1px solid #ccc;
+    border-radius:5px;
+    overflow:hidden;
+}
+
+.records-header{
+    background:#1f262d;
+    color:#fff;
+    padding:12px;
+    font-weight:bold;
+}
+
+.records-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.records-table th{
+    background:#e6e6e6;
+    padding:10px;
+    border:1px solid #ccc;
+}
+
+.records-table td{
+    padding:10px;
+    border:1px solid #ddd;
+}
+
+.records-table tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+/* BUTTONS */
+.btn{
+    padding:6px 10px;
+    color:#fff;
+    text-decoration:none;
+    border-radius:4px;
+    display:inline-block;
+    font-size:13px;
+}
+
+.btn.edit{
+    background:#007bff;
+}
+
+.btn.delete{
+    background:#dc3545;
+    margin-top:5px;
+}
+
+
+/* ===== Body & General ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #f6f8fa, #e9eff5);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ===== Container ===== */
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== Heading ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* ===== Forms ===== */
+.book-form, .update-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+    justify-content: space-between;
+}
+
+.book-form input, .update-form input {
+    flex: 1 1 180px;
+    padding: 12px 15px;
+    border: 1px solid #d1d9e6;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 0.95em;
+}
+
+.book-form input:focus, .update-form input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52,152,219,0.2);
+    outline: none;
+}
+
+.book-form button, .update-form button {
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.book-form button:hover, .update-form button:hover {
+    background-color: #217dbb;
+}
+
+/* ===== Table ===== */
+.records-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.95em;
+}
+
+.records-table th, .records-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.records-table th {
+    background-color: #3498db;
+    color: #fff;
+    font-weight: 500;
+    border-radius: 5px 5px 0 0;
+}
+
+.records-table tr:nth-child(even) {
+    background-color: #f7f9fb;
+}
+
+.records-table tr:hover {
+    background-color: #e3f2fd;
+    transition: 0.3s;
+}
+
+/* ===== Buttons inside table ===== */
+.btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.85em;
+    margin-right: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn.edit {
+    background-color: #2ecc71;
+}
+
+.btn.edit:hover {
+    background-color: #27ae60;
+}
+
+.btn.delete {
+    background-color: #e74c3c;
+}
+
+.btn.delete:hover {
+    background-color: #c0392b;
+}
+
+/* ===== Toggle Records ===== */
+#toggleBtn {
+    margin-bottom: 15px;
+    padding: 10px 22px;
+    background-color: #8e44ad;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#toggleBtn:hover {
+    background-color: #71368a;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .book-form input, .update-form input {
+        flex: 1 1 100%;
+    }
+    .btn {
+        margin-bottom: 5px;
+    }
+}
+
+/* Full page background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f7fd;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main form container */
+.form-container {
+    width: 600px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Heading */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Input fields */
+.form-container input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #cfd8dc;
+    outline: none;
+    font-size: 15px;
+}
+
+.form-container input:focus {
+    border-color: #4CAF50;
+}
+
+/* Submit button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4CAF50;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #43a047;
+}
+
+/* Back link button */
+.back-btn {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
